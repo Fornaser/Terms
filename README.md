@@ -1,1 +1,3 @@
 # Terms
+
+No permissions granted
